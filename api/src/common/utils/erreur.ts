@@ -1,0 +1,15 @@
+export const messageErreur = {
+  NOTE_INEXISTANTE:"La note existe pas",
+  DEVELOPPEUR_INEXISTANTE:"le developpeur existe pas",
+  EDITEUR_INEXISTANT:"l'editeur existe pas",
+  JEU_INEXISTANT:"le jeu existe pas",
+  PLATEFORME_INEXISTANT:"la plateforme existe pas",
+  STATUS_INEXISTANT:"le status existe pas",
+  TYPEJEU_INEXISTANT:"le type de jeu existe pas",
+  UTILISATEUR_INEXISTANT:"l'utilisateur existe pas",
+  IDENTIFIANTS_INVALIDES:"les information de connection sont invalide",
+  DEVELOPPEURS_INEXISTANTE:"un des  developpeurs existe pas",
+  EDITEURS_INEXISTANT:"un des editeur existe pas",
+  TYPEJEUX_INEXISTANT:"un des type de jeu existe pas",
+  PLATEFORMES_INEXISTANT:"une des plateforme existe pas",
+};
