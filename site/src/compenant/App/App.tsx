@@ -11,12 +11,9 @@ import UnEdit from '../UnEdit'
 import ListeEdit from '../ListeEdit/ListeEdit'
 import AjoutCompte from '../AjoutCompte/AjoutCompte'
 import Admin from '../Admin/Admin'
-import AjoutJeu from '../AjoutModifJeu/AjoutModifJeu'
 import { LocalizationProvider } from '@mui/x-date-pickers'
 import { AdapterDayjs } from '@mui/x-date-pickers/AdapterDayjs';
 import 'dayjs/locale/fr-ca';
-import AjoutDev from '../AjoutModifDev/AjoutModifDev'
-import AjoutEdit from '../AjoutModifEdit/AjoutModifEdit'
 import NoterJeu from '../NoterJeu/NoterJeu'
 import AjoutModifJeu from '../AjoutModifJeu/AjoutModifJeu'
 import AjoutModifDev from '../AjoutModifDev/AjoutModifDev'

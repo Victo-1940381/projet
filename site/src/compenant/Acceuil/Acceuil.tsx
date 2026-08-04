@@ -1,4 +1,4 @@
-import React, { useContext, useEffect } from 'react';
+import { useContext, useEffect } from 'react';
 import { Box, Container, Typography, Grid, Paper } from '@mui/material';
 import { LoginContext } from '../../contexte/loginContext';
 import { useNavigate } from 'react-router-dom';

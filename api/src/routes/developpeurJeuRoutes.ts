@@ -3,7 +3,7 @@ import { Req, Res } from "./common/express-types";
 import HttpStatusCodes from "@src/common/constants/HttpStatusCodes";
 import { messageErreur } from "@src/common/utils/erreur";
 import { IDeveloppeurJeu } from "@src/models/developpeurJeuModel";
-import { validateDeveloppeur, validateDeveloppeurJeu } from "@src/middleware/validation";
+import {  validateDeveloppeurJeu } from "@src/middleware/validation";
 
 interface IBodyDeteleUnDeveloppeurJeu {
     jeu: number;

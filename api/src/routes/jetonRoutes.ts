@@ -1,9 +1,7 @@
 import authService from '@src/services/authService';
 import HttpStatusCodes from '@src/common/constants/HttpStatusCodes';
 import { messageErreur } from '@src/common/utils/erreur';
-import parseReq from './common/parseReq';
 import {Req, Res} from './common/express-types';
-import { NextFunction,Request,Response } from 'express';
 
 // **** Functions **** //
 

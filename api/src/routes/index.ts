@@ -17,7 +17,6 @@ import statusRoute from '@src/routes/statusRoute';
 import typeJeuRoute from '@src/routes/typeJeuRoute';
 import typeJeuJeuRoute from '@src/routes/typeJeuJeuRoute';
 import utilisateurRoute from '@src/routes/utilisateurRoute';
-import { validateDeveloppeur } from '@src/middleware/validation';
 
 /******************************************************************************
                                 Middlewares

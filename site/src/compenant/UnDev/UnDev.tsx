@@ -1,5 +1,4 @@
 import { useContext, useEffect, useState } from "react";
-import type { JeuxVideo } from "../../model/jeuxvideo";
 import { useNavigate, useParams } from "react-router-dom";
 import { LoginContext } from "../../contexte/loginContext";
 import axios from "axios";
