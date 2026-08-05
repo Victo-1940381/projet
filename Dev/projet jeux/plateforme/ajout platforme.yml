@@ -1,11 +1,11 @@
 info:
-  name: tout platforme
+  name: ajout platforme
   type: http
-  seq: 1
+  seq: 3
 
 http:
-  method: GET
-  url: http://127.0.0.1:3000/api/plateformes-jeux/jeu/2
+  method: POST
+  url: http://127.0.0.1:3000/api/plateformes
   auth:
     type: bearer
     token: "{{token}}"
