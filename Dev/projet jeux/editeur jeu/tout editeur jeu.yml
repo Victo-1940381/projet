@@ -1,0 +1,17 @@
+info:
+  name: tout editeur jeu
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: http://127.0.0.1:3000/api/editeurs-jeux
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
