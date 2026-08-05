@@ -6,6 +6,12 @@ info:
 http:
   method: POST
   url: http://127.0.0.1:3000/api/plateformes
+  body:
+    type: json
+    data: |-
+      {
+        "nom":"Wii u"
+      }
   auth:
     type: bearer
     token: "{{token}}"

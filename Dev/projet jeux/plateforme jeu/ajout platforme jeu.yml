@@ -1,0 +1,24 @@
+info:
+  name: ajout platforme jeu
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: http://127.0.0.1:3000/api/plateformes-jeux
+  body:
+    type: json
+    data: |-
+      {
+        "jeu":12,
+        "plateforme":41
+      }
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

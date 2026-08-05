@@ -1,0 +1,23 @@
+info:
+  name: ajout type jeu
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: http://127.0.0.1:3000/api/types-jeux
+  body:
+    type: json
+    data: |-
+      {
+        "nom":"teste"
+      }
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
