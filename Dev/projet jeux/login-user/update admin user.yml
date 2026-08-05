@@ -1,0 +1,23 @@
+info:
+  name: update admin user
+  type: http
+  seq: 6
+
+http:
+  method: PUT
+  url: http://127.0.0.1:3000/api/utilisateurs/admin/3
+  body:
+    type: json
+    data: |-
+      {
+        "admin":true
+      }
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

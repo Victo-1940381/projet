@@ -1,0 +1,23 @@
+info:
+  name: update pass user
+  type: http
+  seq: 7
+
+http:
+  method: PUT
+  url: http://127.0.0.1:3000/api/utilisateurs/mot-de-passe/3
+  body:
+    type: json
+    data: |-
+      {
+        "mot_de_passe":"ludo4321"
+      }
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

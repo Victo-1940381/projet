@@ -1,0 +1,25 @@
+info:
+  name: update user
+  type: http
+  seq: 8
+
+http:
+  method: PUT
+  url: http://127.0.0.1:3000/api/utilisateurs/3
+  body:
+    type: json
+    data: |-
+      {
+        "nom":"TestRoute",
+        "mot_de_passe":"ludo4321",
+        "admin":false
+      }
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

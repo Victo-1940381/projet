@@ -1,0 +1,17 @@
+info:
+  name: get tout user
+  type: http
+  seq: 3
+
+http:
+  method: GET
+  url: http://127.0.0.1:3000/api/utilisateurs
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

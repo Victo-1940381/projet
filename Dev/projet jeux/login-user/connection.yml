@@ -1,0 +1,24 @@
+info:
+  name: connection
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://127.0.0.1:3000/api/generatetoken
+  body:
+    type: json
+    data: |-
+      {
+        "userLogin":{
+          "nom":"ludo admin",
+          "pass":"ludoadmin1234"
+        }
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

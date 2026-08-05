@@ -1,0 +1,5 @@
+name: token
+variables:
+  - name: token
+    value: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwibm9tIjoibHVkbyBhZG1pbiIsImFkbWluIjoxLCJpYXQiOjE3ODU5MzU4NjUsImV4cCI6MTc4NjAyMjI2NX0.JGVbaoJiYJkX5nz1A6BVepNQCS9hEhslkXwJOWEKH-I
+    description: ""
