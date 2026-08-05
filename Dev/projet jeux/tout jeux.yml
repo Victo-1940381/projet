@@ -5,7 +5,7 @@ info:
 
 http:
   method: GET
-  url: http://127.0.0.1:3000/api/jeux/genre/open world
+  url: http://127.0.0.1:3000/api/jeux
   auth:
     type: bearer
     token: "{{token}}"

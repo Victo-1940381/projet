@@ -11,17 +11,14 @@ http:
     data: |-
       {
         "jeu":{
-          "nom":"legend of zelda breathrtt of the wild",
-          "description":"c'est un jeu open world tres cool",
+          "nom":"test route",
           "note":0,
-          "status":2,
+          "status":1,
           "date_de_sortie":"2017-03-03",
           "creer_par":1
         },
         "idPlateforme":[
-          35,
-          38,
-          32
+          1
         ],
         "idDeveloppeur":[
           1
@@ -30,8 +27,7 @@ http:
           1
         ],
         "idTypeJeu":[
-          5,
-          30
+          1
         ]
       }
   auth:

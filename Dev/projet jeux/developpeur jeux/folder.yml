@@ -1,0 +1,7 @@
+info:
+  name: developpeur jeux
+  type: folder
+  seq: 8
+
+request:
+  auth: inherit

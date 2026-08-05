@@ -1,0 +1,24 @@
+info:
+  name: delete un dev jeu
+  type: http
+  seq: 5
+
+http:
+  method: DELETE
+  url: http://127.0.0.1:3000/api/developpeurs-jeux/un
+  body:
+    type: json
+    data: |-
+      {
+        "jeu":12,
+        "developpeur":7
+      }
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
