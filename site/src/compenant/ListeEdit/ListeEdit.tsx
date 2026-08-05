@@ -97,11 +97,11 @@ function ListeEdit() {
             minHeight: "100vh",
             justifyContent: "center",
             alignItems: "center",
-            flexDirection: "column",
+            flexDirection: "rows",
             backgroundImage: `linear-gradient(rgba(15,23,42,0.85), rgba(15,23,42,0.95)), url('/editeur.jpg')`,
-            backgroundSize: 'cover',
+            backgroundSize: 'auto',
             backgroundPosition: 'center',
-            backgroundRepeat: 'no-repeat',
+            backgroundRepeat: 'repeat',
             backgroundAttachment: 'fixed',
         }}>
             <Box sx={{ width: "100%", display: "flex", justifyContent: "flex-end", mb: 2, alignItems: "flex-start" }}>

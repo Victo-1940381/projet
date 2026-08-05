@@ -70,18 +70,18 @@ function ListeDev() {
    return (
     
         <Grid container   sx={{backgroundColor:"white",
-        width:"100vw",
+        width:"100%",
         paddingTop:10,
         flexgrow:1,
          textAlign:"center",
-         height:"100vh",
+         minHeight: "100vh",
          justifyContent:"center" ,
          alignItems:"center" ,
-         flexDirection:"column",
+         flexDirection:"rows",
           backgroundImage: `linear-gradient(rgba(15,23,42,0.85), rgba(15,23,42,0.95)), url('/dev.jpg')`,
-            backgroundSize: 'cover',
+            backgroundSize: 'auto',
             backgroundPosition: 'center',
-            backgroundRepeat: 'no-repeat',
+            backgroundRepeat: 'repeat',
             backgroundAttachment: 'fixed',
          }}>
              <Box sx={{ width: "100%", display: "flex", justifyContent: "flex-end", mb: 2, alignItems: "flex-start" }}>
