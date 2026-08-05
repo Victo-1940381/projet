@@ -154,9 +154,11 @@ function ListeEdit() {
 
             {/* LISTE DES ÉDITEURS FILTRÉS */}
             {editeursAffiches.length === 0 ? (
-                <Typography variant="h5" sx={{ color: "white", mt: 4 }}>
+                <Grid size={12}>
+                <Typography variant="h5" sx={{ color: "white"}}>
                     Aucun éditeur ne correspond à ce critère.
                 </Typography>
+                </Grid>
             ) : (
                 editeursAffiches.map(edit => (
                     <Grid key={edit.id} size={12} sx={{ justifyItems: "center", alignContent: "center", border: '1px solid black', my: 1, p: 1, width: "80%" }}>

@@ -247,9 +247,11 @@ function ListeJeux() {
 
             {/* LISTE DES JEUX FILTRÉS */}
             {jeuxAffiches.length === 0 ? (
+                <Grid size={12}>
                 <Typography variant="h5" sx={{ color: "white", mt: 4 }}>
                     Aucun jeu ne correspond à ces critères.
                 </Typography>
+                </Grid>
             ) : (
                 jeuxAffiches.map(jeux => (
                     <Grid key={jeux.id} size={12} sx={{ justifyContentItems: "center", alignContent: "center", border: '1px solid black', my: 1, p: 1, width: "80%" }}>

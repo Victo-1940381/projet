@@ -127,9 +127,11 @@ sx={{
 
 {/* LISTE DES DÉVELOPPEURS FILTRÉS */}
 {devAffiches.length === 0 ? (
-    <Typography variant="h5" sx={{ color: "white", mt: 4 }}>
+    <Grid size={12}>
+    <Typography variant="h5" sx={{ color: "white" }}>
         Aucun développeur ne correspond à ce critère.
     </Typography>
+    </Grid>
 ) : (
     devAffiches.map(dev => (
         <Grid key={dev.id} size={12} sx={{ justifyItems: "center", alignContent: "center", border: '1px solid black', my: 1, p: 1, width: "80%" }}>
