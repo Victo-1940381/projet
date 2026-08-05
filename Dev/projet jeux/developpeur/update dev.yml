@@ -1,0 +1,26 @@
+info:
+  name: update dev
+  type: http
+  seq: 8
+
+http:
+  method: PUT
+  url: http://127.0.0.1:3000/api/developpeurs/9
+  body:
+    type: json
+    data: |-
+      {
+        "nom":"dev a delete",
+        "annee_fondation":2001,
+        "creer_par":1,
+        "status":1
+      }
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

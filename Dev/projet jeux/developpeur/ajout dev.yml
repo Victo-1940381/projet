@@ -1,0 +1,26 @@
+info:
+  name: ajout dev
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: http://127.0.0.1:3000/api/developpeurs
+  body:
+    type: json
+    data: |-
+      {
+        "nom":"Route Dev",
+        "annee_fondation":2000,
+        "creer_par":1,
+        "status":2
+      }
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
