@@ -1,0 +1,25 @@
+info:
+  name: update note
+  type: http
+  seq: 5
+
+http:
+  method: PUT
+  url: http://127.0.0.1:3000/api/notes/6
+  body:
+    type: json
+    data: |-
+      {
+        "creer_par":1,
+        "jeu":1,
+        "note":2.5
+      }
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

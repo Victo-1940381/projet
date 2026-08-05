@@ -6,7 +6,9 @@ info:
 http:
   method: GET
   url: http://127.0.0.1:3000/api/notes
-  auth: inherit
+  auth:
+    type: bearer
+    token: "{{token}}"
 
 settings:
   encodeUrl: true
