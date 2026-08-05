@@ -1,0 +1,15 @@
+info:
+  name: delete jeu
+  type: http
+  seq: 13
+
+http:
+  method: DELETE
+  url: http://127.0.0.1:3000/api/jeux/13
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

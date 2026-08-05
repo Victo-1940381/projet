@@ -1,0 +1,41 @@
+info:
+  name: update jeu
+  type: http
+  seq: 12
+
+http:
+  method: PUT
+  url: http://127.0.0.1:3000/api/jeux/13
+  body:
+    type: json
+    data: |-
+      {
+        "jeu":{
+          "nom":"delete moi ca",
+          "note":0,
+          "status":1,
+          "date_de_sortie":"2017-03-03",
+          "creer_par":1
+        },
+        "idPlateforme":[
+          1
+        ],
+        "idDeveloppeur":[
+          1
+        ],
+        "idEditeur":[
+          1
+        ],
+        "idTypeJeu":[
+          1
+        ]
+      }
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
