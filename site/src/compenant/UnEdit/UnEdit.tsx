@@ -109,7 +109,7 @@ function UnEdit(){
                 </Grid>
                   <Grid size={6} sx={{alignItems:"center", justifyContent:"center",  textAlign:"right",border:"2px solid black"}}  >
                    <Typography variant="h4"  sx={{color:"black"}}>
-                    jeux developpé par {edit.nom}:
+                    jeux edité par {edit.nom}:
                    </Typography>
                    </Grid>
                    <Grid size={6} sx={{alignItems:"center", justifyContent:"center",  textAlign:"left",border:"2px solid black"}}  >
